@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.apk
+*.aab
+outputs/
+window*.xml
+captures/
+externalNativeBuild/
+.cxx/
